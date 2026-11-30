@@ -3,3 +3,10 @@ dist
 .env
 .vercel
 .superpowers
+.live
+dist-e2e
+test-results
+playwright-report
+.agentflow
+ios/App/Pods
+ios/App/build
