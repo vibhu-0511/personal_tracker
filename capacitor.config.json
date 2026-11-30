@@ -1,0 +1,8 @@
+{
+  "appId": "com.CHANGE_ME.forge",
+  "appName": "Forge",
+  "webDir": "dist",
+  "server": {
+    "hostname": "localhost"
+  }
+}
